@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "template": "history_data_display",
+  "display_name": "历史数据显示",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      64,
+      216,
+      343,
+      223
+    ],
+    "B": [
+      95,
+      225,
+      369,
+      226
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 10348,
+      "sha256": "88ecd625212ca0bd0f3ed2d51a0ce73e6794e45bdb1601c787b8826b2c5a5861",
+      "sample_a_sha256": "d88eb655dee2210ccec29adf27506c9b21c26d0231943dfab173b69ee0288b90",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 418,
+          "top": 422,
+          "right": 426,
+          "bottom": 430
+        }
+      ],
+      "anchor_groups": [
+        {
+          "x": 2542,
+          "y": 2546
+        }
+      ]
+    }
+  ]
+}

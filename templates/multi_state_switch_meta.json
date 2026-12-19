@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "multi_state_switch",
+  "display_name": "多状态切换开关",
+  "formats": [
+    {
+      "id": 50236,
+      "name": "EBClipboardObject",
+      "file": "multi_state_switch_50236.bin"
+    }
+  ]
+}

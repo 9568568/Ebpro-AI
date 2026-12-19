@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "recipe_view",
+  "display_name": "配方检视",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "recipe_view_50273.bin"
+    }
+  ]
+}

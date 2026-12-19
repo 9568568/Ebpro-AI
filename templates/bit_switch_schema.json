@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "template": "bit_switch",
+  "display_name": "位状态设置",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      100,
+      120,
+      140,
+      60
+    ],
+    "B": [
+      260,
+      310,
+      210,
+      95
+    ]
+  },
+  "formats": [
+    {
+      "id": 50300,
+      "name": "EBClipboardObject",
+      "byte_length": 974,
+      "sha256": "0cb8fdd18daa0d58b12b2c6db4d56a6d4b33c77798b75f105991d74b38b3dd86",
+      "sample_a_sha256": "5b333219cd0f0d581f58a7a5c683069ef8a6a4fe152810a7d51050199a2e463a",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 422,
+          "top": 426,
+          "right": 430,
+          "bottom": 434
+        }
+      ],
+      "anchor_groups": [
+        {
+          "x": 498,
+          "y": 502
+        },
+        {
+          "x": 526,
+          "y": 530
+        }
+      ]
+    }
+  ]
+}

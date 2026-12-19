@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "flow_block",
+  "display_name": "流动块",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "flow_block_50273.bin"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "template": "event_display",
+  "display_name": "事件显示",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      516,
+      51,
+      300,
+      200
+    ],
+    "B": [
+      528,
+      220,
+      343,
+      223
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 876,
+      "sha256": "2242b8edbc60a8754a85310c8da371e3cdb68f9f4449d6f2a947e1b4b3a6ffed",
+      "sample_a_sha256": "e3700ae4271067531a192b7a94db08e7db104404bfd6888d10f22d498ce011a6",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 468,
+          "top": 472,
+          "right": 476,
+          "bottom": 480
+        }
+      ],
+      "anchor_groups": []
+    }
+  ]
+}

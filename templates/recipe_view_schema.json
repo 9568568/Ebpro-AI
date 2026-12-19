@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "template": "recipe_view",
+  "display_name": "配方检视",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      52,
+      331,
+      300,
+      200
+    ],
+    "B": [
+      75,
+      345,
+      326,
+      203
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 688,
+      "sha256": "8cd3f5adede6ecb1639c98a33649e626a75d2dcd298e9d04407b76a906b8d282",
+      "sample_a_sha256": "89e6cf08ea519b1ed988e1a676d38d343ac81e489b4326dceb5029fafa76be80",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 418,
+          "top": 422,
+          "right": 426,
+          "bottom": 430
+        }
+      ],
+      "anchor_groups": []
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "template": "polygon",
+  "display_name": "多边形",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      95,
+      490,
+      290,
+      99
+    ],
+    "B": [
+      175,
+      40,
+      265,
+      121
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 378,
+      "sha256": "90fe88cee54ffc0b0693fb6b5c943f7826300500c388feeb23ee9c3439c12db9",
+      "sample_a_sha256": "d72fa4c646ca8d5eaac66c113c6c0bdd4eca7f0a75433fc497b9036c5e9e5b44",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 151,
+          "top": 155,
+          "right": 159,
+          "bottom": 163
+        }
+      ],
+      "anchor_groups": [
+        {
+          "x": 304,
+          "y": 308
+        }
+      ]
+    }
+  ]
+}

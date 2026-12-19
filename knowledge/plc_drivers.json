@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "drivers": {
+    "s7": {
+      "profiles": [
+        {"file": "s7_mw_display.json", "sha256": "9373677d32863a2b98a244d532271da0abc02393b77b826058e6f482b28ba11e"},
+        {"file": "s7_m_sw.json", "sha256": "de9c046755b2aefc4a5eef1229c25f7656953992505c422fbd7889235978fe94"},
+        {"file": "s7_dbn_ro.json", "sha256": "136be84d9bff7c7e7f0455d9347ee62b65994bcfabd5311b61efa41e033f77b5"},
+        {"file": "s7_mw_rw.json", "sha256": "21bb7753a14d4c401e2740e2aedc08123ed635f461f6e332918efdfdd1f4df42"},
+        {"file": "s7_dbn_rw.json", "sha256": "58278d1205b0c47d2fcb4cf56393de69052942a83f539cbf6f7308f49f6152a9"},
+        {"file": "s7_dbnbit_lamp.json", "sha256": "9d9d967a78c8ea8c4cf7dc9c74ab499b1a364124be5e08f3721d8d3d1a045d36"},
+        {"file": "s7_m_toggle.json", "sha256": "d275ea6891b2b73dfba47bce5b2bbad5bf721934c0e52f1ae6a9a627aa0137e0"},
+        {"file": "s7_md_fro.json", "sha256": "645bd1655aa2b41ce0374b392be11f44fc4c26fecbb6256d5e3b7c20d7423058"},
+        {"file": "s7_md_frw.json", "sha256": "6e9ad6319a42a76b8b130d0c6954217f8ce45ee86e76a516cc3e1511a2a27e67"},
+        {"file": "s7_md_iro.json", "sha256": "ce42f443639c7ff50a0a4b59eeb539b107674a08aa438c852ce4e2e73bb0f4d6"},
+        {"file": "s7_md_irw.json", "sha256": "f33e37af13dedbb99da96a1f7b659d802e0a5baf2feb7aea651daf7a75f4e935"},
+        {"file": "s7_dbdn_fro.json", "sha256": "b2722d1f89bd21d1fc2df4b6a4d704263e9a1b4b7bf75bb1201139adcee54872"},
+        {"file": "s7_dbdn_frw.json", "sha256": "aded9f2121d7855d193943f8d3c4435c6d7ae3425e7fe5e129be54667b6143aa"},
+        {"file": "s7_dbdn_iro.json", "sha256": "e0ed189d9b63ad01eb8bea2b9a3d644396135cafc863b64f3cf890540467a50e"},
+        {"file": "s7_dbdn_irw.json", "sha256": "58c61432367e22743f63e5a031fc23d1dd3826b40e8384ed490ffb8750dfd733"}
+      ],
+      "version": 1, "codec": "s7_absolute", "radix": 10, "bit_range": [0, 7],
+      "areas": {"I": 1, "Q": 1, "M": 1, "IB": 8, "QB": 8, "MB": 8, "IW": 16, "QW": 16, "MW": 16, "ID": 32, "QD": 32, "MD": 32, "DBnBit": 1, "DBBn": 8, "DBn": 16, "DBDn": 32},
+      "read_only": ["I", "IB", "IW", "ID"]
+    },
+    "h3u": {
+      "profiles": [
+        {"file": "h3u_d_display.json", "sha256": "149bbfd685ee6a2b61caac672d545450d9aa2f700a955fa49ebc6ca66a216e04"},
+        {"file": "h3u_m_sw.json", "sha256": "339dc859f3d41ecab63de070ff45a52c3e2177b71bf4de47707f97e88054afbe"},
+        {"file": "h3u_d_rw.json", "sha256": "9bdc1ea6cad5cb53d5e522b8242e8c58e367104c969bd3098c19f56f3c28e617"},
+        {"file": "h3u_m_lamp.json", "sha256": "790c4c370e3ec3cc6f5807571bb79a9178ca5048c50919f09213c7872075abef"},
+        {"file": "h3u_m_toggle.json", "sha256": "6e091b6eed0d7d331479204109d8b8e1188833289af6d3e322cf4deddb72d628"},
+        {"file": "h3u_d_fro.json", "sha256": "90de8246f09fe705b0f06fe6aa34777ba71cbc108509aa3c46e590ce7e8211d7"},
+        {"file": "h3u_d_frw.json", "sha256": "a6ec9a9a1d57f046d7177d0b779f16db09d46d65a3d8065642ba32134e8f476d"},
+        {"file": "h3u_d_iro.json", "sha256": "a34f677a8d73625b75744cdc55881f3570bb1a40d347ca8aa785d552dd42ce4a"},
+        {"file": "h3u_d_irw.json", "sha256": "3bdc6f726a359e9fb1824cc2b8329a8559053c785c113399989d7b2d6ee6ff21"}
+      ],
+      "version": 1, "codec": "h3u", "radix": 10,
+      "radix_by_area": {"X": 8, "Y": 8}, "areas": {"X": 1, "Y": 1, "M": 1, "M8000": 1, "SM": 1, "S": 1, "T_Bit": 1, "C_Bit": 1, "D": 16, "SD": 16, "R": 16, "T": 16, "C": 16, "C_Double": 32},
+      "read_only": ["X"]
+    },
+    "modbus_tcp": {
+      "profiles": [
+        {"file": "modbus_tcp_4x_display.json", "sha256": "e33b43a94643a44dc14317276a0254fee6026cb36a1ee4a4ce68dceb02feb9ef"},
+        {"file": "mb_0x_lamp.json", "sha256": "9b88c8d9ee35ccce1bc2da4ff9567298dfb9669feb7b4217c560e940ad5e110a"},
+        {"file": "mb_0x_toggle.json", "sha256": "ab54576dbf7f96777c37cdf69cc29024dec9b32ebdee0f9a6791de130cd26640"},
+        {"file": "mb_4x_fro.json", "sha256": "91f164b2a0c8cb437eefb079ac199b67a2960308c873fae373997d4cfd7c6343"},
+        {"file": "mb_4x_frw.json", "sha256": "98c4b5ac33273b4905cbdabbec2efd65b89e8dc2e4b87189a54b78f1211e8bfc"},
+        {"file": "mb_4x_iro.json", "sha256": "8ae5e6362ef0a8114a5c2c25abe565834ab53d2421f6f7eb87263681080daf61"},
+        {"file": "mb_4x_irw.json", "sha256": "d6a26f611d8c90df85856ef8b77132a1553d45cf58ab5a9e98e4a93fc3f6e72d"}
+      ],
+      "version": 1, "codec": "modbus_one_based", "radix": 10, "bit_range": [0, 15],
+      "areas": {"0x": 1, "1x": 1, "3x": 16, "4x": 16, "3x_bit": 1, "4x_bit": 1},
+      "read_only": ["1x", "3x", "3x_bit"]
+    },
+    "twincat": {
+      "version": 1, "codec": "symbol",
+      "areas": {}
+    },
+    "codesys": {
+      "version": 1, "codec": "symbol",
+      "areas": {}
+    },
+    "omron": {
+      "version": 1, "codec": "symbol",
+      "areas": {}
+    },
+    "s7commplus": {
+      "version": 1, "codec": "symbol", "preview_only": true,
+      "areas": {}
+    },
+    "h5u": {
+      "profiles": [
+        {"file": "h5u_uw_ro.json", "sha256": "15f9fc45f3b7c1d6e9a0e8223f55cd19db931d106257f830382849d446a90651"},
+        {"file": "h5u_uw_rw.json", "sha256": "4303f24a27f3c7e55e89b83aafb1a9b2dc63496598a10fbd09f9944a33847c4e"},
+        {"file": "h5u_ub_lamp.json", "sha256": "8e556be9115834fb623b3183426e302836d2bfb1ed5171cda30623e425d42fea"},
+        {"file": "h5u_ub_sw.json", "sha256": "3c440b7db77895d4777b3a6a4f55bed51bcacc67afae17cb1f49962097d07685"},
+        {"file": "h5u_ub_toggle.json", "sha256": "4762a2d66e443a09910c6ecf8f2cde7dd22af555f64ed980ee32742f4a835b2c"},
+        {"file": "h5u_uw_fro.json", "sha256": "1754b673ec8752e465c8eb9b33bb0e003d0f9d1040c55bd56436357f9c7c9e3a"},
+        {"file": "h5u_uw_frw.json", "sha256": "cd9e03ad1a2218865bdfc58077651f5025b623cdb850dd52132aabc4de549d17"},
+        {"file": "h5u_uw_iro.json", "sha256": "6cd36fbd949cb14b90a4af3cd4407b499b44ec32a3fc0238ebe48259705ee714"},
+        {"file": "h5u_uw_irw.json", "sha256": "f86a6350b180cc938d49f3e00560be68f400e1b58a87f8c4424e00704449378f"}
+      ],
+      "version": 1, "codec": "md_decimal", "preview_areas": ["M", "D"], "profile_only": true,
+      "areas": {"UB": 1, "UW": 16, "M": 1, "D": 16},
+      "read_only": []
+    },
+    "fx3u": {
+      "profiles": [
+        {"file": "fx_d_ro.json", "sha256": "e93918ca6ef85b0ae89534dc245e320bb26cb1e3d522546a7d46fefb430b3e95"},
+        {"file": "fx_d_rw.json", "sha256": "43a69d74ab975578857f475f39228ae28b5fa6a128e0e0f6015fd9cd0d1a8c69"},
+        {"file": "fx_m_sw.json", "sha256": "919b5b09782cad9a0be08905eebdf0eb7997e6e157c822bf6bb3dc4299792202"},
+        {"file": "fx_m_lamp.json", "sha256": "b985ba186e7de4a39ae77d24e7d3a1e5aa5dc447a2e1d6f0ebc4504e63d47664"},
+        {"file": "fx_x_lamp.json", "sha256": "95c88f673e3f4b7fea0052b38706a07fa11daaef513054c6a3ef391bb3e4c6bc"},
+        {"file": "fx_y_lamp.json", "sha256": "c2bb84f75ce5c775837deeb224184de0dcc9c3ab7596dad7e6d28f4780d9c422"},
+        {"file": "fx_m_toggle.json", "sha256": "9adaaf9d0c0f26964b2989f021695c9bf487bfd751b2d9586f1f0fc15bd61542"},
+        {"file": "fx_d_fro.json", "sha256": "af3164c6d03cfa271df21ba5d59b2beb4acd3a1351381c9778b74cd65ad09837"},
+        {"file": "fx_d_frw.json", "sha256": "eafea63e5d8d46ded890868aec25c8d682c13683cc4417a7deaa689044852dd8"},
+        {"file": "fx_d_iro.json", "sha256": "c24f89235ef8800f48fc792c6f0000b818ca88953e2dc50369a4ec6c3612887a"},
+        {"file": "fx_d_irw.json", "sha256": "48520c5cf9a2d69602f86069499cfa8c4d9ea9110124acf74e48f28f704faa9d"}
+      ],
+      "version": 1, "codec": "md_decimal", "profile_only": true,
+      "areas": {"M": 1, "D": 16, "X": 1, "Y": 1, "T": 16}, "radix_by_area": {"X": 8, "Y": 8},
+      "read_only": ["X"]
+    },
+    "q": {
+      "profiles": [
+        {"file": "q_d_ro.json", "sha256": "920f899782e4339dd73511e7d8ebf952682b019c1e04c69031a240e5c7d8a6b1"},
+        {"file": "q_d_rw.json", "sha256": "f414ae816c3f38e8dde2180ea1dd63e76d093cd01816e9b855c042cc32696bd4"},
+        {"file": "q_m_sw.json", "sha256": "e4110901bc4ee5f6c5057c9afefd29abccef2b5536bdce95ef931eaf24842fde"},
+        {"file": "q_m_lamp.json", "sha256": "45c68b1a933cb3b85e7baa29854b21634ccf694a93469d60cb348a0f745b51a1"},
+        {"file": "q_x_lamp.json", "sha256": "052dda6ef5dbdceb1a2044ef1ff97a0479c47bce82f026c7b43ab9e7cba4fbb2"},
+        {"file": "q_y_lamp.json", "sha256": "e244e3059307d7b323f8f9e9257ba9ec3b09982595f08d02d02926137c4047f5"},
+        {"file": "q_m_toggle.json", "sha256": "2a4336ff66d309a7709a854ff94d1a77f51503e70f79674b8aaf9cddcdffca2e"},
+        {"file": "q_d_fro.json", "sha256": "4dd6d3a7cd8ac3677e96c5278f429cc0b052f4003e1286bd4fcdadb9ab8933af"},
+        {"file": "q_d_frw.json", "sha256": "377b6103c7b01212b67deeb77021d1337f525fb32ad08bd4db23d04bc6ad6c5b"},
+        {"file": "q_d_iro.json", "sha256": "529b06c501597957fd767fcee6e28be08963c0c2a13b6a047faea05269ad519f"},
+        {"file": "q_d_irw.json", "sha256": "b7c0c9bc772560788d5868b40b65c521050758d3d98836d66e6f3419d9455bde"}
+      ],
+      "version": 1, "codec": "md_decimal", "profile_only": true,
+      "areas": {"M": 1, "D": 16, "X": 1, "Y": 1}, "radix_by_area": {"X": 16, "Y": 16},
+      "read_only": ["X"]
+    },
+    "dvp": {
+      "profiles": [
+        {"file": "dvp_d_ro.json", "sha256": "3af0cbb83ce65573c731ae77c5920645c509acf106ad5b6ec9d0c293fc4f0eeb"},
+        {"file": "dvp_d_rw.json", "sha256": "dbfe48c9b409f9b8ae8ffa5659cbabf029abf9498a7b9f5b61e4535d95d1884e"},
+        {"file": "dvp_m_sw.json", "sha256": "488f9f851c06bf58ff44c0b90b2fa17a966bdf3dc4bd4eef2f2e0fc836150d8d"},
+        {"file": "dvp_m_lamp.json", "sha256": "ae28c8af539e7f9f007305432fa7970fb48605d7dbccd00cf3e67849ed97c7dc"},
+        {"file": "dvp_x_lamp.json", "sha256": "5000c627ae048320ced9ec4c7419547454a0b7d075e443d48f7e0e78d4fb90d5"},
+        {"file": "dvp_y_lamp.json", "sha256": "d799d4beeedf27ba8573c77062baf2290093abab3e148dcef46f8ccbdaade774"},
+        {"file": "dvp_m_toggle.json", "sha256": "cbbf1e698fa05f1a54cdf9f003c174a1889534b0607434b3a30d69a15ad2d4cb"},
+        {"file": "dvp_d_fro.json", "sha256": "9134c03bf0e79179c3f56971908dcc77473b3249a340644721dba5ba6825e3a1"},
+        {"file": "dvp_d_frw.json", "sha256": "841dfa70868777477597929f7c49c35ed5fee6b06ae7148d7dc3d6adbd0cd1f2"},
+        {"file": "dvp_d_iro.json", "sha256": "8dcea7ab1f1fb48206592e831af30d671ff1fb4d2f9dc8b6672bdef70ac7bf2b"},
+        {"file": "dvp_d_irw.json", "sha256": "0bce93b8d1e7e98e7d3b0f1229bf17b56eef55e026c35ad12003120f5eb21a8c"}
+      ],
+      "version": 1, "codec": "md_decimal", "profile_only": true,
+      "areas": {"M": 1, "D": 16, "X": 1, "Y": 1}, "radix_by_area": {"X": 8, "Y": 8},
+      "read_only": ["X"]
+    },
+    "xd": {
+      "profiles": [
+        {"file": "xd_x_lamp.json", "sha256": "6cb32793f59878e595221e2509d64d25cffbe3657d8e62e7c89ec1032c496935"},
+        {"file": "xd_y_lamp.json", "sha256": "f192451c69e064250571ed4284d4b5d1a8a966bf10ce13ed80a6e7c48f59b623"},
+        {"file": "xd_y_sw.json", "sha256": "0d5eba2adaa74d9a8e3680bec00bb11bff4a3c77179910bf25ebe46aec22b9c7"},
+        {"file": "xd_y_toggle.json", "sha256": "e1edcc6293e3734c86d835817f803f5a7dde3e1d542a4762299bed5c1e65bc14"},
+        {"file": "xd_m_lamp.json", "sha256": "71541ff79cebfe593f004b1bec5bed95c19b4cb663f71571618dacba1052f5ad"},
+        {"file": "xd_m_sw.json", "sha256": "9a4ddbffc3ea371fe89cb3601d252e9af984616c1ef8b1188ff8137b34aeca17"},
+        {"file": "xd_m_toggle.json", "sha256": "739e45aed898190841ef496a68680e9dab7661a21ddf32493aa3e9c50cadd05c"},
+        {"file": "xd_hm_lamp.json", "sha256": "86843ea1d769599b7be100876090ca592a9b45da25281080d4541a6ad8413366"},
+        {"file": "xd_hm_sw.json", "sha256": "dd012d744820b5928a8c20ac6e5f7cfe4ca8dec100ea0a17073435aa81b74db7"},
+        {"file": "xd_hm_toggle.json", "sha256": "047008efac17471a4683b34457e1f5f038f71c125411d910a57e0d3e85e5ede8"},
+        {"file": "xd_d_ro.json", "sha256": "b5eed9fb31439b575146ad53bd4a25db41bf623c0b2db4dc2ab9facd227072f6"},
+        {"file": "xd_d_rw.json", "sha256": "0f4082840659d9ceb1252e5e99f51501551addb7704f81b85c0da86f767ab696"},
+        {"file": "xd_d_fro.json", "sha256": "6bbb518b836c79676d695cdd55e98cfedcd2c64673d915f7000b0304d98ee523"},
+        {"file": "xd_d_frw.json", "sha256": "e9699bbf9711216bbd7428dcc75e4d729f7bc1d7b6e76d38f8b9db9719ace6a5"},
+        {"file": "xd_d_iro.json", "sha256": "d28e185b5d3441a91c82f3442ca6b5204686f2f19721d36543ba2f59477f5cf3"},
+        {"file": "xd_d_irw.json", "sha256": "4ab5639c108f9c5a729be29471699afd26a40e1d1ac0f2cba916c7e821f611b4"},
+        {"file": "xd_hd_ro.json", "sha256": "b1cb61fad903cc9749c03553cc14740d6d78c3831fe14a43624a0c56132e21f4"},
+        {"file": "xd_hd_rw.json", "sha256": "2d05af5e4bf5ab2bace0355a09b824359c8dafd50f3f8ef12ffde4ac626d1884"},
+        {"file": "xd_hd_fro.json", "sha256": "ef6a484efd4deef2d52f8a68eb1019a4f9386d9dd615426e82a12a5b71848a91"},
+        {"file": "xd_hd_frw.json", "sha256": "7e432a661722ba8a2f26f9b3cdc30690fe0b7ddf4879e7274245a30263ad88da"},
+        {"file": "xd_hd_iro.json", "sha256": "86a7fe8e9e6d77dcbee76b13c965868ce45f534b0e97aaa011bb6094e3795c5b"},
+        {"file": "xd_hd_irw.json", "sha256": "fed4a947794e2c6c6f87f4509350ec23b8d5a361d016cae675c49eba8647f485"}
+      ],
+      "version": 1, "codec": "md_decimal", "profile_only": true,
+      "areas": {"M": 1, "D": 16, "HM": 1, "HD": 16, "X": 1, "Y": 1}, "radix_by_area": {"X": 8, "Y": 8},
+      "read_only": ["X"]
+    },
+    "xc": {
+      "profiles": [
+        {"file": "xc_d_ro.json", "sha256": "19c463c3ad37d07c28db0952e3b2649b6541916dc281a0837877e72956d66c1a"},
+        {"file": "xc_d_rw.json", "sha256": "ca0e284c1657cd74ad803418a36c75d1e105230905df0b2895558c0d5f0ef28a"},
+        {"file": "xc_m_sw.json", "sha256": "9c3a2f0fec4f6648330afda8eedd6f6405f834bfcc7842fac359a5a0c00f3646"},
+        {"file": "xc_m_lamp.json", "sha256": "db2f66bcc87072f72a49728aa8efe213f06815dce7124f6a00b70a1f9840f9af"},
+        {"file": "xc_x_lamp.json", "sha256": "1db8510d331526ccdecce8bdd03b5c5973c724c8156299701ce7989e017536ad"},
+        {"file": "xc_y_lamp.json", "sha256": "e52977362c3b5fb0e6f2fd66d3e0f12ef3b8f17e1c474648d70d8a4c8e8e67b8"},
+        {"file": "xc_m_toggle.json", "sha256": "0344eec0678485da24f6dd4e169962b42ba9572e65b23f26dcce4b2644abb9df"},
+        {"file": "xc_d_fro.json", "sha256": "60939f0d8397aa09e584102a931877c8af8d25ba59cee8e8b303a447dcccf9d4"},
+        {"file": "xc_d_frw.json", "sha256": "e40716d10f7dceb319813a202ef4f32333099f49ef208e8c9fd74cf4709350a2"},
+        {"file": "xc_d_iro.json", "sha256": "8caf6481b17e456afc11b70529974f5ab9a099c4859eb0fcaa81a453caa5c7af"},
+        {"file": "xc_d_irw.json", "sha256": "5d744437543e7c0733c6c4f6238bd3407e66068c9ab90968c53e26fc22be1964"}
+      ],
+      "version": 1, "codec": "md_decimal", "profile_only": true,
+      "areas": {"M": 1, "D": 16, "X": 1, "Y": 1}, "radix_by_area": {"X": 8, "Y": 8},
+      "read_only": ["X"]
+    }
+  }
+}

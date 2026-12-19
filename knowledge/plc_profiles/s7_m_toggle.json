@@ -1,0 +1,111 @@
+{
+  "schema": 2,
+  "editor": "421s",
+  "driver": "s7",
+  "area": "M",
+  "kind": "bit_switch",
+  "bits": 1,
+  "alignment": 1,
+  "shape": {
+    "signature": "dd0100",
+    "template": "0cb8fdd18daa0d58b12b2c6db4d56a6d4b33c77798b75f105991d74b38b3dd86",
+    "rect": 190,
+    "anchor": null,
+    "protected": "8238d243a9454615e50aeb2a0f97c307c21997b747f32612681bda566a94517f",
+    "part": 25,
+    "state_anchors": [
+      266,
+      294
+    ],
+    "selector": "030800"
+  },
+  "properties": {
+    "一般属性": {
+      "1151": "切换开关"
+    }
+  },
+  "sizes": [
+    [
+      144,
+      39
+    ]
+  ],
+  "evidence": [
+    {
+      "sample": "b0d11c249c04d95e7570e47415a9cba2b3b9c15f8581d10bc996a35a3e67ff4e",
+      "blind": "d0754156845dcbbb58ec0705fa7f72bc971bfc2b4f19abdaedb53afe7b6e9f17",
+      "errors": 0
+    },
+    {
+      "sample": "75850c030248c40c352e383427cbfa63e478ccffc662add0bb94d6b409b03255",
+      "blind": "d0754156845dcbbb58ec0705fa7f72bc971bfc2b4f19abdaedb53afe7b6e9f17",
+      "errors": 0
+    }
+  ],
+  "ranges": [
+    [
+      0,
+      10000
+    ]
+  ],
+  "offset_digits": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "verified_offsets": [
+    "124",
+    "0",
+    "10000",
+    "4",
+    "1000",
+    "8000"
+  ],
+  "styles": [
+    {
+      "size": [
+        192,
+        58
+      ],
+      "fields": {
+        "blob_properties": {
+          "label_font": "黑体",
+          "label_size": 20,
+          "label_color": "#FFFFFF",
+          "label_color_state_1": "#9BFFE6",
+          "label_horizontal_position": "center",
+          "label_vertical_position": "center",
+          "label_text_align": "center",
+          "use_picture": false,
+          "use_vector": false,
+          "label_state_1": "使能开"
+        },
+        "mode": "切换开关",
+        "label": "使能关"
+      },
+      "samples": [
+        "de9fda9df91e40d123848557ea0f760a08d2356ec02d061c468fa48b81c9e5db",
+        "cdafcae2bf2f511072594afdac2a35882a718c5e350e146a2bfeae247777349e"
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "anchors": [
+        [
+          272,
+          53,
+          15
+        ],
+        [
+          306,
+          62,
+          18
+        ]
+      ],
+      "protected": "58dfb256417acbad18257a94c0488763a512672324de6e74e725edd5380140a9"
+    }
+  ]
+}

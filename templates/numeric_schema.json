@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "template": "numeric",
+  "display_name": "数值",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "native_move_and_resize_replay",
+  "formats": [
+    {
+      "id": 50300,
+      "name": "EBClipboardObject",
+      "byte_length": 1055,
+      "sha256": "159bba4de748dabc32656d13d13eea4f6738b4fabbe81c786fd5242f439bbe7d",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 605,
+          "top": 609,
+          "right": 613,
+          "bottom": 617
+        }
+      ],
+      "anchor_groups": []
+    }
+  ]
+}

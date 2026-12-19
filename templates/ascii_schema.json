@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "template": "ascii",
+  "display_name": "ASCII",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      100,
+      120,
+      140,
+      60
+    ],
+    "B": [
+      260,
+      310,
+      210,
+      95
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 983,
+      "sha256": "ca0f82fcbdaec65486217e52e18ecdb7960ba5f219fde9c092c88df07d26d2d9",
+      "sample_a_sha256": "930c40baeb93d6fa63a328ac0c2962d2dcf1b28389615b77a13ce9c60b38cd98",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 455,
+          "top": 459,
+          "right": 463,
+          "bottom": 467
+        }
+      ],
+      "anchor_groups": []
+    }
+  ]
+}

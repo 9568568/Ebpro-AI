@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "template": "table",
+  "display_name": "表格",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      40,
+      39,
+      310,
+      260
+    ],
+    "B": [
+      63,
+      53,
+      336,
+      263
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 387,
+      "sha256": "569235346fa5603eefc895ebd4d596a2bddca21ee19f0b1b913451cef2aebdc7",
+      "sample_a_sha256": "5d7c3462a1646bf61a57c23b9233e0bcccf4514deaebd1bfb8acf085ba1100b1",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        }
+      ],
+      "anchor_groups": []
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schema": 2,
+  "editor": "421s",
+  "driver": "h5u",
+  "area": "UW",
+  "kind": "numeric",
+  "bits": 32,
+  "alignment": 16,
+  "shape": {
+    "signature": "560200",
+    "template": "159bba4de748dabc32656d13d13eea4f6738b4fabbe81c786fd5242f439bbe7d",
+    "rect": 373,
+    "anchor": 463,
+    "protected": "81260d1b698a86299a3471654b4d4dc36e0e6a3a90c518af73d47a0b02c36838",
+    "part": 29,
+    "selector": "0b0000"
+  },
+  "properties": {
+    "格式": {
+      "1952": "32-bit Signed",
+      "1200": "0",
+      "1203": "9999"
+    },
+    "一般属性": {
+      "1206": true
+    }
+  },
+  "sizes": [
+    [
+      144,
+      39
+    ]
+  ],
+  "evidence": [
+    {
+      "sample": "e533b652af458c94777d426043e9d73f579d1104457571fc16b78480e0060dbc",
+      "blind": "688801f3be443e821930212e8c5ec80fbcd3895e021acdf08e113d0b0692275d",
+      "errors": 0
+    },
+    {
+      "sample": "c55c0a254122c6901eae9bdfbda3341a0e0c853e794203b28b90e7533368c278",
+      "blind": "688801f3be443e821930212e8c5ec80fbcd3895e021acdf08e113d0b0692275d",
+      "errors": 0
+    }
+  ],
+  "ranges": [
+    [
+      0,
+      9999
+    ]
+  ],
+  "offset_digits": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "verified_offsets": [
+    "124",
+    "0",
+    "9999",
+    "4",
+    "1000"
+  ]
+}

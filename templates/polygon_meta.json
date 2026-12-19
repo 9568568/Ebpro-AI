@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "polygon",
+  "display_name": "多边形",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "polygon_50273.bin"
+    }
+  ]
+}

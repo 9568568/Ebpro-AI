@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "DialogName": "位状态指示灯/位状态切换开关的属性",
+  "tabs": [
+    {
+      "TabName": "一般属性",
+      "AutomationId": "",
+      "Occurrence": 1,
+      "Depth": 2,
+      "ControlCount": 9,
+      "errors": []
+    },
+    {
+      "TabName": "安全",
+      "AutomationId": "",
+      "Occurrence": 1,
+      "Depth": 2,
+      "ControlCount": 2,
+      "errors": []
+    },
+    {
+      "TabName": "图片",
+      "AutomationId": "",
+      "Occurrence": 1,
+      "Depth": 2,
+      "ControlCount": 4,
+      "errors": []
+    },
+    {
+      "TabName": "标签",
+      "AutomationId": "",
+      "Occurrence": 1,
+      "Depth": 2,
+      "ControlCount": 2,
+      "errors": []
+    },
+    {
+      "TabName": "轮廓",
+      "AutomationId": "",
+      "Occurrence": 1,
+      "Depth": 2,
+      "ControlCount": 8,
+      "errors": []
+    }
+  ],
+  "controls": [
+    {
+      "TabName": "一般属性",
+      "TabIndex": 1,
+      "ControlType": "EditControl",
+      "Name": "描述 :",
+      "AutomationId": "1174",
+      "Value": "",
+      "ValueSource": "ValuePattern"
+    },
+    {
+      "TabName": "一般属性",
+      "TabIndex": 1,
+      "ControlType": "RadioButtonControl",
+      "Name": "位状态指示灯",
+      "AutomationId": "1037",
+      "Value": true,
+      "ValueSource": "SelectionItemPattern"
+    },
+    {
+      "TabName": "一般属性",
+      "TabIndex": 1,
+      "ControlType": "RadioButtonControl",
+      "Name": "位状态切换开关",
+      "AutomationId": "1038",
+      "Value": false,
+      "ValueSource": "SelectionItemPattern"
+    },
+    {
+      "TabName": "一般属性",
+      "TabIndex": 1,
+      "ControlType": "CheckBoxControl",
+      "Name": "输出反向",
+      "AutomationId": "1856",
+      "Value": false,
+      "ValueSource": "TogglePattern"
+    },
+    {
+      "TabName": "一般属性",
+      "TabIndex": 1,
+      "ControlType": "ComboBoxControl",
+      "Name": "模式 :",
+      "AutomationId": "1153",
+      "Value": "无",
+      "ValueSource": "ValuePattern"
+    },
+    {
+      "TabName": "一般属性",
+      "TabIndex": 1,
+      "ControlType": "CheckBoxControl",
+      "Name": "若当前状态无相对应的图片时, 不显示图片",
+      "AutomationId": "1568",
+      "Value": false,
+      "ValueSource": "TogglePattern"
+    },
+    {
+      "TabName": "一般属性",
+      "TabIndex": 1,
+      "ControlType": "ComboBoxControl",
+      "Name": "设备 :",
+      "AutomationId": "1646",
+      "Value": "Local HMI",
+      "ValueSource": "ValuePattern"
+    },
+    {
+      "TabName": "一般属性",
+      "TabIndex": 1,
+      "ControlType": "EditControl",
+      "Name": "Static",
+      "AutomationId": "2510",
+      "Value": "0",
+      "ValueSource": "ValuePattern"
+    },
+    {
+      "TabName": "一般属性",
+      "TabIndex": 1,
+      "ControlType": "ComboBoxControl",
+      "Name": " Down",
+      "AutomationId": "",
+      "Value": "LB",
+      "ValueSource": "ValuePattern"
+    },
+    {
+      "TabName": "安全",
+      "TabIndex": 2,
+      "ControlType": "CheckBoxControl",
+      "Name": "使用寄存器状态/数值",
+      "AutomationId": "",
+      "Value": false,
+      "ValueSource": "TogglePattern"
+    },
+    {
+      "TabName": "安全",
+      "TabIndex": 2,
+      "ControlType": "ComboBoxControl",
+      "Name": "用户限制 Down",
+      "AutomationId": "",
+      "Value": "无",
+      "ValueSource": "ValuePattern"
+    },
+    {
+      "TabName": "图片",
+      "TabIndex": 3,
+      "ControlType": "CheckBoxControl",
+      "Name": "使用图片",
+      "AutomationId": "1269",
+      "Value": true,
+      "ValueSource": "TogglePattern"
+    },
+    {
+      "TabName": "图片",
+      "TabIndex": 3,
+      "ControlType": "CheckBoxControl",
+      "Name": "调整对象尺寸为图片原尺寸",
+      "AutomationId": "1895",
+      "Value": false,
+      "ValueSource": "TogglePattern"
+    },
+    {
+      "TabName": "图片",
+      "TabIndex": 3,
+      "ControlType": "CheckBoxControl",
+      "Name": "使用向量图",
+      "AutomationId": "1268",
+      "Value": false,
+      "ValueSource": "TogglePattern"
+    },
+    {
+      "TabName": "图片",
+      "TabIndex": 3,
+      "ControlType": "ComboBoxControl",
+      "Name": "状态 :",
+      "AutomationId": "1208",
+      "Value": "0",
+      "ValueSource": "ValuePattern"
+    },
+    {
+      "TabName": "标签",
+      "TabIndex": 4,
+      "ControlType": "CheckBoxControl",
+      "Name": "使用文字标签",
+      "AutomationId": "1272",
+      "Value": false,
+      "ValueSource": "TogglePattern"
+    },
+    {
+      "TabName": "标签",
+      "TabIndex": 4,
+      "ControlType": "CheckBoxControl",
+      "Name": "使用文字库 ",
+      "AutomationId": "1545",
+      "Value": false,
+      "ValueSource": "TogglePattern"
+    },
+    {
+      "TabName": "轮廓",
+      "TabIndex": 5,
+      "ControlType": "CheckBoxControl",
+      "Name": "图钉",
+      "AutomationId": "1601",
+      "Value": false,
+      "ValueSource": "TogglePattern"
+    },
+    {
+      "TabName": "轮廓",
+      "TabIndex": 5,
+      "ControlType": "EditControl",
+      "Name": "X :",
+      "AutomationId": "1050",
+      "Value": "260",
+      "ValueSource": "ValuePattern"
+    },
+    {
+      "TabName": "轮廓",
+      "TabIndex": 5,
+      "ControlType": "EditControl",
+      "Name": " Y :",
+      "AutomationId": "1052",
+      "Value": "310",
+      "ValueSource": "ValuePattern"
+    },
+    {
+      "TabName": "轮廓",
+      "TabIndex": 5,
+      "ControlType": "EditControl",
+      "Name": " 宽度 :",
+      "AutomationId": "1045",
+      "Value": "210",
+      "ValueSource": "ValuePattern"
+    },
+    {
+      "TabName": "轮廓",
+      "TabIndex": 5,
+      "ControlType": "EditControl",
+      "Name": "高度 :",
+      "AutomationId": "1044",
+      "Value": "95",
+      "ValueSource": "ValuePattern"
+    },
+    {
+      "TabName": "轮廓",
+      "TabIndex": 5,
+      "ControlType": "EditControl",
+      "Name": "宽度(%) :",
+      "AutomationId": "1056",
+      "Value": "100",
+      "ValueSource": "ValuePattern"
+    },
+    {
+      "TabName": "轮廓",
+      "TabIndex": 5,
+      "ControlType": "EditControl",
+      "Name": "高度(%) :",
+      "AutomationId": "1060",
+      "Value": "100",
+      "ValueSource": "ValuePattern"
+    },
+    {
+      "TabName": "轮廓",
+      "TabIndex": 5,
+      "ControlType": "CheckBoxControl",
+      "Name": "保持长/宽比例",
+      "AutomationId": "1602",
+      "Value": false,
+      "ValueSource": "TogglePattern"
+    }
+  ],
+  "errors": [],
+  "complete": true,
+  "MainWindowName": "EasyBuilder Pro V6.10.02.421s : EBProject1 - [10 - WINDOW_010]"
+}

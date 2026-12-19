@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "picture",
+  "display_name": "图片",
+  "formats": [
+    {
+      "id": 50280,
+      "name": "EBClipboardObject",
+      "file": "picture_50280.bin"
+    }
+  ]
+}

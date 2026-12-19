@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "meter",
+  "display_name": "表针",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "meter_50273.bin"
+    }
+  ]
+}

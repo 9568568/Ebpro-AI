@@ -1,0 +1,243 @@
+[
+  {
+    "window_no": 10,
+    "canvas_width": 1024,
+    "canvas_height": 600,
+    "blocks": [
+      {
+        "type": "header_bar",
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 60,
+        "title": "总览",
+        "subtitle": "运行总览"
+      },
+      {
+        "type": "metric_card",
+        "x": 24,
+        "y": 80,
+        "width": 240,
+        "height": 92,
+        "label": "运行温度",
+        "address": "LW-3",
+        "integer_digits": 3,
+        "decimal_places": 1,
+        "unit": "℃"
+      },
+      {
+        "type": "nav_bar",
+        "x": 0,
+        "y": 550,
+        "width": 1024,
+        "height": 50,
+        "items": [
+          {
+            "label": "总览",
+            "window_no": 10
+          },
+          {
+            "label": "控制",
+            "window_no": 11
+          },
+          {
+            "label": "设定",
+            "window_no": 12
+          },
+          {
+            "label": "流程",
+            "window_no": 13
+          }
+        ],
+        "active": 0
+      }
+    ]
+  },
+  {
+    "window_no": 11,
+    "canvas_width": 1024,
+    "canvas_height": 600,
+    "blocks": [
+      {
+        "type": "header_bar",
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 60,
+        "title": "控制",
+        "subtitle": "运行总览"
+      },
+      {
+        "type": "button_bar",
+        "x": 24,
+        "y": 80,
+        "width": 420,
+        "height": 56,
+        "items": [
+          {
+            "label": "启动",
+            "address": "LB-2"
+          },
+          {
+            "label": "停止",
+            "address": "LB-3"
+          }
+        ]
+      },
+      {
+        "type": "nav_bar",
+        "x": 0,
+        "y": 550,
+        "width": 1024,
+        "height": 50,
+        "items": [
+          {
+            "label": "总览",
+            "window_no": 10
+          },
+          {
+            "label": "控制",
+            "window_no": 11
+          },
+          {
+            "label": "设定",
+            "window_no": 12
+          },
+          {
+            "label": "流程",
+            "window_no": 13
+          }
+        ],
+        "active": 1
+      }
+    ]
+  },
+  {
+    "window_no": 12,
+    "canvas_width": 1024,
+    "canvas_height": 600,
+    "blocks": [
+      {
+        "type": "header_bar",
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 60,
+        "title": "设定",
+        "subtitle": "运行总览"
+      },
+      {
+        "type": "form_card",
+        "x": 24,
+        "y": 80,
+        "width": 430,
+        "height": 150,
+        "title": "温区设定",
+        "rows": [
+          {
+            "label": "目标温度",
+            "address": "LW-10",
+            "integer_digits": 3,
+            "decimal_places": 1,
+            "unit": "℃"
+          }
+        ]
+      },
+      {
+        "type": "nav_bar",
+        "x": 0,
+        "y": 550,
+        "width": 1024,
+        "height": 50,
+        "items": [
+          {
+            "label": "总览",
+            "window_no": 10
+          },
+          {
+            "label": "控制",
+            "window_no": 11
+          },
+          {
+            "label": "设定",
+            "window_no": 12
+          },
+          {
+            "label": "流程",
+            "window_no": 13
+          }
+        ],
+        "active": 2
+      }
+    ]
+  },
+  {
+    "window_no": 13,
+    "canvas_width": 1024,
+    "canvas_height": 600,
+    "blocks": [
+      {
+        "type": "header_bar",
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 60,
+        "title": "流程",
+        "subtitle": "运行总览"
+      },
+      {
+        "type": "pipe_connector",
+        "x": 24,
+        "y": 80,
+        "width": 455,
+        "height": 132,
+        "points": [
+          [
+            12,
+            24
+          ],
+          [
+            180,
+            24
+          ],
+          [
+            180,
+            96
+          ],
+          [
+            398,
+            96
+          ]
+        ],
+        "arrow": true,
+        "nodes": true
+      },
+      {
+        "type": "nav_bar",
+        "x": 0,
+        "y": 550,
+        "width": 1024,
+        "height": 50,
+        "items": [
+          {
+            "label": "总览",
+            "window_no": 10
+          },
+          {
+            "label": "控制",
+            "window_no": 11
+          },
+          {
+            "label": "设定",
+            "window_no": 12
+          },
+          {
+            "label": "流程",
+            "window_no": 13
+          }
+        ],
+        "active": 3
+      }
+    ]
+  }
+]

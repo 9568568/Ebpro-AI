@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "moving_shape_three",
+  "display_name": "移动图形",
+  "formats": [
+    {
+      "id": 50236,
+      "name": "EBClipboardObject",
+      "file": "moving_shape_three_50236.bin"
+    }
+  ]
+}

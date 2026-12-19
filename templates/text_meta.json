@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "text",
+  "display_name": "文字/批注",
+  "formats": [
+    {
+      "id": 50280,
+      "name": "EBClipboardObject",
+      "file": "text_50280.bin"
+    }
+  ]
+}

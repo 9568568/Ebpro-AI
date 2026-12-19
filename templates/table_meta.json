@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "table",
+  "display_name": "表格",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "table_50273.bin"
+    }
+  ]
+}

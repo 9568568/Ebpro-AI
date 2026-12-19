@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "template": "rectangle",
+  "display_name": "矩形",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      100,
+      120,
+      140,
+      60
+    ],
+    "B": [
+      260,
+      310,
+      210,
+      95
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 310,
+      "sha256": "72999ef99d3f0f5f1da83ee4716e6074d2a39f67e2b440a2612cd0307f3a4189",
+      "sample_a_sha256": "f0c03344a601e340b5d4606b73415bd26f7f815e23fdd705dfe1ab5b1dca77c3",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 151,
+          "top": 155,
+          "right": 159,
+          "bottom": 163
+        }
+      ],
+      "anchor_groups": [
+        {
+          "x": 233,
+          "y": 237
+        }
+      ]
+    }
+  ]
+}

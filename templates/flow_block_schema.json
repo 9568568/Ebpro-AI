@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "template": "flow_block",
+  "display_name": "流动块",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      515,
+      92,
+      248,
+      106
+    ],
+    "B": [
+      578,
+      472,
+      315,
+      126
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 405,
+      "sha256": "4cc6cd8a3fb5eff29093f57211c67579db379996da19316546fcccb2e80844b9",
+      "sample_a_sha256": "f00b8f85fdae443d86af19a7adb890864c73779f81ff0821084cef8ecf5b1ca5",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        }
+      ],
+      "anchor_groups": []
+    }
+  ]
+}

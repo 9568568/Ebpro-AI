@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "operation_log",
+  "display_name": "操作记录检视",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "operation_log_50273.bin"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "set_word",
+  "display_name": "多状态设置",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "set_word_50273.bin"
+    }
+  ]
+}

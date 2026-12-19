@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "template": "slider",
+  "display_name": "滑动开关",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      100,
+      120,
+      140,
+      60
+    ],
+    "B": [
+      260,
+      310,
+      210,
+      95
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 494,
+      "sha256": "a8a9bbbb883da333436e259f5278a58c86f75c14b3927f23f487f5b8c839858e",
+      "sample_a_sha256": "988eedabd448119f427e8359b8306c2aa5e3bb108968d6503c580aad671359bc",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        }
+      ],
+      "anchor_groups": []
+    }
+  ]
+}

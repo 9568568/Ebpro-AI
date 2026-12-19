@@ -1,0 +1,152 @@
+{
+  "schema": 2,
+  "editor": "421s",
+  "driver": "s7",
+  "area": "DBn",
+  "kind": "numeric",
+  "bits": 16,
+  "alignment": 16,
+  "shape": {
+    "signature": "dd0100",
+    "template": "159bba4de748dabc32656d13d13eea4f6738b4fabbe81c786fd5242f439bbe7d",
+    "rect": 373,
+    "anchor": 463,
+    "protected": "104e64cf672e7f11754ff03e8b81511af44593c1beb6993105f321dc74854eee",
+    "part": 30,
+    "selector": "680000"
+  },
+  "evidence": [
+    {
+      "sample": "f6938b17c0ab51cbf6dd7518ebe33d11016ea48b20bebb983735d15941c7013f",
+      "blind": "3e7fbc80c9a515455b68d245c968cea98e6a65f639cb6468c33acab5b6557041",
+      "errors": 0
+    },
+    {
+      "sample": "eeb9b9a536451a2ff2215392b99c6386de350a4b0ec204a725fe22ab5b1f1ab7",
+      "blind": "3e7fbc80c9a515455b68d245c968cea98e6a65f639cb6468c33acab5b6557041",
+      "errors": 0
+    }
+  ],
+  "properties": {
+    "格式": {
+      "1952": "16-bit Signed"
+    },
+    "一般属性": {
+      "1206": false
+    }
+  },
+  "offset_digits": [
+    5,
+    6,
+    7
+  ],
+  "sizes": [
+    [
+      144,
+      39
+    ]
+  ],
+  "ranges": [
+    [
+      0,
+      9998
+    ]
+  ],
+  "blocks": [
+    1,
+    2,
+    10,
+    100
+  ],
+  "verified_offsets": [
+    "100124",
+    "10000",
+    "20004",
+    "1009998",
+    "1008000",
+    "100000",
+    "20000"
+  ],
+  "styles": [
+    {
+      "size": [
+        213,
+        60
+      ],
+      "fields": {
+        "blob_properties": {
+          "data_format": "16-bit Signed",
+          "input_enabled": false,
+          "integer_digits": 4,
+          "decimal_places": 0,
+          "font_size": 32,
+          "device_min": 0,
+          "device_max": 9999,
+          "font_color": "#006F76",
+          "use_vector": false,
+          "draw_interior": false,
+          "draw_frame": false,
+          "text_alignment": "center",
+          "horizontal_position": "center",
+          "vertical_position": "center"
+        }
+      },
+      "samples": [
+        "746d0977dca348c8eb4918c5ace02f579dc886b8fa44adc4688664e8260ad5a4",
+        "1003c54f4e76e20b512355a1301c1c8200a2543e1706d478f878fb75889f0cba"
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "anchors": [
+        [
+          463,
+          58,
+          5
+        ]
+      ],
+      "protected": "8fe775309646a08bbfc7648d0cf3d8d2b736c04ca1ff9e9d9ac29e68630a98c9"
+    },
+    {
+      "size": [
+        121,
+        40
+      ],
+      "fields": {
+        "blob_properties": {
+          "data_format": "16-bit Signed",
+          "input_enabled": false,
+          "integer_digits": 4,
+          "decimal_places": 0,
+          "font_size": 18,
+          "device_min": 0,
+          "device_max": 9999,
+          "font_color": "#123247",
+          "use_vector": false,
+          "draw_interior": false,
+          "draw_frame": false,
+          "text_alignment": "center",
+          "horizontal_position": "center",
+          "vertical_position": "center"
+        }
+      },
+      "samples": [
+        "8e5e8bbf464e9524d34cf4776d9f99b7e741b095ba720341f045265b3ec21590",
+        "d3b8ed7bf7cd3ada61655bbba2573efcfa6e11611058dfb72a008ffb20f98d4c"
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "anchors": [
+        [
+          463,
+          34,
+          6
+        ]
+      ],
+      "protected": "74a9eb1e4386dd5f0102f32f391aefadebdaf65e12cd713d7b85e0fd7a748b82"
+    }
+  ]
+}

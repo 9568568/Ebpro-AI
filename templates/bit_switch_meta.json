@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "bit_switch",
+  "display_name": "位状态设置",
+  "formats": [
+    {
+      "id": 50300,
+      "name": "EBClipboardObject",
+      "file": "bit_switch_50300.bin"
+    }
+  ]
+}

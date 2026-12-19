@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "event_display",
+  "display_name": "事件显示",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "event_display_50273.bin"
+    }
+  ]
+}

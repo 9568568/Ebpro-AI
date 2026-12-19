@@ -1,0 +1,59 @@
+{
+  "schema": 2,
+  "editor": "421s",
+  "driver": "q",
+  "area": "Y",
+  "kind": "bit_lamp",
+  "bits": 1,
+  "alignment": 1,
+  "shape": {
+    "signature": "7a0000",
+    "template": "d3ff49b61b936e98f5368f4fffd85c585b02fb0fb732c783e9e24907a789b3e7",
+    "rect": 197,
+    "anchor": null,
+    "protected": "835481e7b025e549f7451d6b8ff58bd04c827ae20d0fbb2c2848cc6ca809b879",
+    "part": 23,
+    "state_anchors": [
+      273,
+      301
+    ],
+    "selector": "9d0000"
+  },
+  "properties": {},
+  "sizes": [
+    [
+      144,
+      39
+    ]
+  ],
+  "evidence": [
+    {
+      "sample": "7cb29269be626e9bde7c860e9d5f3ddeda22192749255e5577577ac4ec0c06e2",
+      "blind": "5e927a9871a8b9146c8c26fbb1157bb8968da0006b1b6a33552665fac00116ea",
+      "errors": 0
+    },
+    {
+      "sample": "9ddbee0d7aef992dd940554474cb8853b2633a90cb03dbbb03c0bc3974ade32c",
+      "blind": "5e927a9871a8b9146c8c26fbb1157bb8968da0006b1b6a33552665fac00116ea",
+      "errors": 0
+    }
+  ],
+  "ranges": [
+    [
+      0,
+      4095
+    ]
+  ],
+  "offset_digits": [
+    1,
+    2,
+    3
+  ],
+  "verified_offsets": [
+    "10F",
+    "0",
+    "FFF",
+    "F",
+    "FF"
+  ]
+}

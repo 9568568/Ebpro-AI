@@ -1,0 +1,17 @@
+Maii Studio · DeepSeek Harness 接入
+
+单次使用时，在 DeepSeek Harness 中打开本文件夹，指定目标为威纶通 EasyBuilder Pro。工具调用方法见 AGENTS.md。
+
+长期接入
+1. 双击根目录「02-生成MCP配置.cmd」，打开 MCP\本机配置。
+2. 把 deepseek-harness.patch.json 中的配置项合并到 %USERPROFILE%\.dsh\profiles\desktop\cordis.patch.yml 的 patch 数组。若已有 maii-studio 则更新该项，保留其他服务。
+3. 重载后，maii-studio 通过 App\MaiiStudioMCP.exe 连接。需要桌面服务时会启动 App\MaiiStudioUI.exe。
+
+默认 full 列出 35 个工具。精简档可在 Maii 未运行时双击「03-启动MaiiAI-core.cmd」，再连接客户端。
+如只想让当前客户端精简，在客户端的 maii-studio 配置里将 args 改为 ["--stdio-bridge","--tool-profile","core"] 并重载。
+显式参数优先于 MAII_MCP_PROFILE。两者均省略时沿用已连接服务的档位。精简档仍支持按名称调用隐藏工具。
+可将同目录「推荐工作流提示词.txt」复制到对话中使用。
+
+威纶通工程可使用 generate_hmi_layout 生成，并用 read_active_canvas 核对。
+
+移动便携包后，从新目录启动 Maii 即可刷新 MCP\本机配置。已注册的客户端请重新接入并重载。

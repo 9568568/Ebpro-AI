@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "line",
+  "display_name": "直线",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "line_50273.bin"
+    }
+  ]
+}

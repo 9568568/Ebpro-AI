@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "template": "alarm_table",
+  "display_name": "报警显示",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      100,
+      120,
+      140,
+      60
+    ],
+    "B": [
+      260,
+      310,
+      210,
+      95
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 896,
+      "sha256": "3596f3fd680716eea8a4363bc98f4c2ec8c7da9993611542fa95e8aa0843c58e",
+      "sample_a_sha256": "e665cca96e4b8759a32419114d2bb945bc5ce755961e0d9ef66dbaf65b8b7173",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 488,
+          "top": 492,
+          "right": 496,
+          "bottom": 500
+        }
+      ],
+      "anchor_groups": [
+        {
+          "x": 564,
+          "y": 568
+        }
+      ]
+    }
+  ]
+}

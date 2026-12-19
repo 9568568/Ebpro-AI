@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "template": "line",
+  "display_name": "直线",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      100,
+      120,
+      140,
+      60
+    ],
+    "B": [
+      260,
+      310,
+      210,
+      95
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 310,
+      "sha256": "2bf0de169aa6002a84f793cfa491f50d02bb0eb153a3e49720c39c7c7c621d5b",
+      "sample_a_sha256": "0e5cc24915fa887a019dc87d9125681aaf06b94b8c40436e4013d551a0eed056",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 151,
+          "top": 155,
+          "right": 159,
+          "bottom": 163
+        }
+      ],
+      "anchor_groups": [
+        {
+          "x": 233,
+          "y": 237
+        }
+      ]
+    }
+  ]
+}

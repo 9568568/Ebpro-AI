@@ -1,0 +1,10 @@
+PySide6>=6.8,<6.12
+fastapi
+uvicorn
+mcp>=1.12,<2
+pydantic>=2
+pywin32
+uiautomation
+cryptography
+opencv-python-headless
+rapidocr-onnxruntime

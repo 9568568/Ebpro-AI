@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "function_key",
+  "display_name": "功能键",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "function_key_50273.bin"
+    }
+  ]
+}

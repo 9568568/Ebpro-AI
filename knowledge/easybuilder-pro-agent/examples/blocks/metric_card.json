@@ -1,0 +1,18 @@
+{
+  "canvas_width": 800,
+  "canvas_height": 480,
+  "blocks": [
+    {
+      "type": "metric_card",
+      "x": 24,
+      "y": 80,
+      "width": 240,
+      "height": 92,
+      "label": "运行温度",
+      "address": "LW-3",
+      "integer_digits": 3,
+      "decimal_places": 1,
+      "unit": "℃"
+    }
+  ]
+}

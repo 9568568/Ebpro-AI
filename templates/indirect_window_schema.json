@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "template": "indirect_window",
+  "display_name": "间接窗口",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      110,
+      145,
+      142,
+      64
+    ],
+    "B": [
+      735,
+      313,
+      150,
+      62
+    ]
+  },
+  "formats": [
+    {
+      "id": 50236,
+      "name": "EBClipboardObject",
+      "byte_length": 936,
+      "sha256": "ec1e4824e7df6f7bdcef59ed372504c153105afbf4dadb620d42d497bfc3bc10",
+      "sample_a_sha256": "8b2707a1c71f78d19182c02507ff6eb568ad482ca3f8dfab932136588a2d054b",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 412,
+          "top": 416,
+          "right": 420,
+          "bottom": 424
+        }
+      ],
+      "anchor_groups": [
+        {
+          "x": 488,
+          "y": 492
+        }
+      ]
+    }
+  ]
+}

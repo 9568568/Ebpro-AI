@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "ellipse",
+  "display_name": "椭圆",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "ellipse_50273.bin"
+    }
+  ]
+}

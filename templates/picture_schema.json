@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "template": "picture",
+  "display_name": "图片",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "native_position_probe",
+  "formats": [
+    {
+      "id": 50280,
+      "name": "EBClipboardObject",
+      "byte_length": 872,
+      "sha256": "e86060953bdba7ad7fbd7ffcc6ef2b8b906b318a54bd84e3248c94dbd26a80e8",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 540,
+          "top": 544,
+          "right": 548,
+          "bottom": 552
+        }
+      ],
+      "anchor_groups": [
+        {
+          "x": 616,
+          "y": 620
+        }
+      ]
+    }
+  ]
+}

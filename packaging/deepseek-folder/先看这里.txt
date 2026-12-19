@@ -1,0 +1,8 @@
+Maii Studio · HMI 工程生成
+
+1. 完整解压便携包。默认双击「01-启动MaiiAI.cmd」。想让模型只看到 16 个常用工具，请在 Maii 未运行时双击「03-启动MaiiAI-core.cmd」。
+2. 威纶通 EasyBuilder Pro 用户先打开目标 .emtp 或 .cmtp 工程。
+3. 在 DeepSeek Harness 或 Codex 中选择本文件夹作为工作区，把参考图或 PLC 点表放入 Workspace\inputs。告诉 AI 所需页面与目标窗口。
+4. 推荐把「Docs\推荐工作流提示词.txt」复制到 DeepSeek 或其他模型的对话中。
+
+打开 Maii 后，可从 MCP\本机配置 注册客户端。也可双击「02-生成MCP配置.cmd」手动生成。移动便携包后，从新目录启动即可刷新配置，已注册的客户端请重新接入。详见「快速上手与常见问题.md」。

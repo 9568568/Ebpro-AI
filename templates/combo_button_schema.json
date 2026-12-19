@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "template": "combo_button",
+  "display_name": "组合按钮",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      100,
+      120,
+      140,
+      60
+    ],
+    "B": [
+      260,
+      310,
+      210,
+      95
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 9946,
+      "sha256": "36cb1452300816a6242b974d9467f489933a9bc28999cbcee533c72f6d92c7cc",
+      "sample_a_sha256": "1ef1d1a47ec5bb98af335265e54efcc52268a4506562bbe658055c0f485821c0",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        }
+      ],
+      "anchor_groups": []
+    }
+  ]
+}

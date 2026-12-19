@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "template": "moving_shape_three",
+  "display_name": "移动图形",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      110,
+      145,
+      142,
+      64
+    ],
+    "B": [
+      312,
+      449,
+      103,
+      64
+    ]
+  },
+  "formats": [
+    {
+      "id": 50236,
+      "name": "EBClipboardObject",
+      "byte_length": 2279,
+      "sha256": "363418b7b893409ec5ddb45775b9c7a8dbe9ab3a5cb2b276563ac8aacbc4a1a4",
+      "sample_a_sha256": "9705746acf31af4b0dac6da32cb753a521ace72e73361c8bca5e7e7c875916b0",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 1515,
+          "top": 1519,
+          "right": 1523,
+          "bottom": 1527
+        }
+      ],
+      "anchor_groups": [
+        {
+          "x": 1591,
+          "y": 1595
+        },
+        {
+          "x": 1615,
+          "y": 1619
+        },
+        {
+          "x": 1639,
+          "y": 1643
+        }
+      ]
+    }
+  ]
+}

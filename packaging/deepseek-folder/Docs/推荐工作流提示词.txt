@@ -1,0 +1,13 @@
+请在已打开的 EasyBuilder Pro 工程中按以下流程工作，保留用户的原始工程和已有控件。
+1. 先用 get_ebpro_environment 查实例、工程和模态窗口。多开用 select_ebpro_instance 选定目标。
+2. 用 list_project_windows 核对窗口，切页用 switch_project_window。目标不唯一时请用户确认。
+3. 点表建页先 import_plc_tags。核对设备名、驱动、地址、读写权限和 warnings，缺项不要猜。
+4. 用 generate_project_from_tags 建页，tag_table 填上一步的 table_id。先传 preview_only=true 核对计划。
+5. 有阻断项就停止。获得写入授权后按计划执行，保留外部 PLC 绑定，禁止改成本机演示地址。
+6. 修改存量页先 read_active_canvas，再 inspect_plc_bindings。缺字段时用从 1 起的 canvas_index 单件补读。
+7. 单件修改用最新 object_ref 调 plan_hmi_change，换址同时提供 device 和 address。核对计划后用 apply_hmi_change。
+8. 同页批量外观用 plan_batch_update，确认后用 apply_batch_update。进度用 get_batch_update_status 查询。
+9. 自定义布局先 validate_hmi_layout，再用 generate_hmi_layout 整页生成。长任务按 task_id 查询，勿重发。
+10. 写后回读，核对主地址、读写属性、显示格式、位置和非目标对象。报告已核实项和未知项。
+11. 遇到 503 或 needs_review 立即停手，保留弹窗和现场，报告已完成部分并询问用户，禁止自动重试。
+12. 清页、删除、覆盖和保存须有用户明确授权。禁止保存时也不要启动会保存工程的离线模拟。

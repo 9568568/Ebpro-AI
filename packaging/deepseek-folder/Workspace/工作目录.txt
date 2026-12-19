@@ -1,0 +1,4 @@
+此目录为 Maii AI 的默认工作区（Workspace）：
+- 请把待识别的 HMI 参考图（PNG/JPG/BMP/WEBP）放在这里（或 inputs 子目录）。
+- 拆图产物保存在 assets\，每次工具调用的完整 JSON 返回记录保存在 runs\。
+- 内部运行文件保存在 .maii-runtime\（请勿手动删除运行中的 api_key.txt）。

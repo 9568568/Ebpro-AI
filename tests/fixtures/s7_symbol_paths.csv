@@ -1,0 +1,7 @@
+Name,Device,Address,Type,Comment,Access
+Line1Running,DemoA,"""Line.1"".Axis[-1,2].Running",BOOL,一号线运行,RO
+Line2Running,DemoA,"""Line.2"".Axis[-1,2].Running",BOOL,二号线运行,RO
+AxisSpeed,DemoA,DB_Demo.Axis[1].Speed,REAL,一轴速度,RO
+ProcessValue,DemoA,"DB_Demo.""Loop.2""[0][1].PV",INT,回路测量值,RO
+Start,DemoA,DB_Demo.Axis[1].Start,BOOL,一轴启动,RW
+Spare,DemoB,Spare.Unit.Running,BOOL,备用单元运行,RO

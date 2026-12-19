@@ -1,0 +1,32 @@
+{
+  "canvas_width": 800,
+  "canvas_height": 480,
+  "blocks": [
+    {
+      "type": "nav_bar",
+      "x": 0,
+      "y": 430,
+      "width": 800,
+      "height": 50,
+      "items": [
+        {
+          "label": "总览",
+          "window_no": 10
+        },
+        {
+          "label": "控制",
+          "window_no": 11
+        },
+        {
+          "label": "设定",
+          "window_no": 12
+        },
+        {
+          "label": "流程",
+          "window_no": 13
+        }
+      ],
+      "active": 0
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "template": "bar_graph",
+  "display_name": "棒图",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      100,
+      120,
+      140,
+      60
+    ],
+    "B": [
+      260,
+      310,
+      210,
+      95
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 588,
+      "sha256": "c2e4aef43e33798a9b5161ca1fdf10be6e37b5dc237502e3aac34ce53e3246b9",
+      "sample_a_sha256": "97186d52021d01db48340815ad0d7b66f387079c0af1f369ea3528b0093571b9",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        }
+      ],
+      "anchor_groups": []
+    }
+  ]
+}

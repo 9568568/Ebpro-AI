@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "slider",
+  "display_name": "滑动开关",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "slider_50273.bin"
+    }
+  ]
+}

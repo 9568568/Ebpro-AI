@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "template": "word_lamp",
+  "display_name": "多状态指示灯",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "native_single_field_move_and_resize_replay",
+  "formats": [
+    {
+      "id": 50280,
+      "name": "EBClipboardObject",
+      "byte_length": 5609,
+      "sha256": "0130162567de5119d9c71d2a6fe420e33c658bf71a2d0945067b2b052bc2f582",
+      "status": "matched",
+      "rect_groups": [
+        {"left": 24, "top": 28, "right": 32, "bottom": 36},
+        {"left": 447, "top": 451, "right": 455, "bottom": 459}
+      ],
+      "anchor_groups": [
+        {"x": 523, "y": 527},
+        {"x": 551, "y": 555}
+      ]
+    }
+  ]
+}

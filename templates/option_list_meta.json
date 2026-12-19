@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "option_list",
+  "display_name": "项目选单",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "option_list_50273.bin"
+    }
+  ]
+}

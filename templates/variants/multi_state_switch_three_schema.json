@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "template": "multi_state_switch_three",
+  "display_name": "多状态切换开关",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      110,
+      145,
+      142,
+      64
+    ],
+    "B": [
+      260,
+      310,
+      210,
+      95
+    ]
+  },
+  "formats": [
+    {
+      "id": 50236,
+      "name": "EBClipboardObject",
+      "byte_length": 5861,
+      "sha256": "35ad4fa2cf90250cb4da4be44e26c66225a87b740085929c1ec4fed21b11a045",
+      "sample_a_sha256": "017077d4c5d215f1cceb09b5b9a4c9d033b3dc562cf3406ae3ef31df34a10837",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 483,
+          "top": 487,
+          "right": 491,
+          "bottom": 495
+        }
+      ],
+      "anchor_groups": [
+        {
+          "x": 559,
+          "y": 563
+        },
+        {
+          "x": 587,
+          "y": 591
+        },
+        {
+          "x": 611,
+          "y": 615
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 2,
+  "editor": "421s",
+  "driver": "xc",
+  "area": "D",
+  "kind": "numeric",
+  "bits": 16,
+  "alignment": 16,
+  "shape": {
+    "signature": "420000",
+    "template": "159bba4de748dabc32656d13d13eea4f6738b4fabbe81c786fd5242f439bbe7d",
+    "rect": 373,
+    "anchor": 463,
+    "protected": "42105caf65cd6ecbb484ba7bfe625b6fb4bd8cf53d7460e7898cb7225ae32cf7",
+    "part": 30,
+    "selector": "070000"
+  },
+  "evidence": [
+    {
+      "sample": "a648611b36d8b1b4e39048bb04d55d1bb1505de869c01630520b0af5f537f8ee",
+      "blind": "3e5190d5520d118768ccb6218c03132fc1519f2094168219995c9b657e58a2c1",
+      "errors": 0
+    },
+    {
+      "sample": "8943d283107136627c7abc069f7841c02ab3efad2fcce7b9d707630295c4a84e",
+      "blind": "3e5190d5520d118768ccb6218c03132fc1519f2094168219995c9b657e58a2c1",
+      "errors": 0
+    }
+  ],
+  "properties": {
+    "格式": {
+      "1952": "16-bit Signed"
+    },
+    "一般属性": {
+      "1206": false
+    }
+  },
+  "offset_digits": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sizes": [
+    [
+      144,
+      39
+    ]
+  ],
+  "ranges": [
+    [
+      0,
+      7999
+    ]
+  ],
+  "verified_offsets": [
+    "124",
+    "0",
+    "7999",
+    "4",
+    "1000"
+  ]
+}

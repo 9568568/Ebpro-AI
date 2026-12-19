@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "template": "operation_log",
+  "display_name": "操作记录检视",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      531,
+      308,
+      300,
+      200
+    ],
+    "B": [
+      550,
+      325,
+      323,
+      203
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 593,
+      "sha256": "4fa4e45e194b4e2b2af18752aa1845da1ea0f48c19ce74a4747614e7ea462621",
+      "sample_a_sha256": "7f0722cbde754cf3ff4875528b76f47c8e2415c7d5930ebeac8f2f174f0d0b48",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        }
+      ],
+      "anchor_groups": []
+    }
+  ]
+}

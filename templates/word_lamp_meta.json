@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "word_lamp",
+  "display_name": "多状态指示灯",
+  "formats": [
+    {
+      "id": 50280,
+      "name": "EBClipboardObject",
+      "file": "word_lamp_50280.bin"
+    }
+  ]
+}

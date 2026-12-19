@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "numeric",
+  "display_name": "数值",
+  "formats": [
+    {
+      "id": 50300,
+      "name": "EBClipboardObject",
+      "file": "numeric_50300.bin"
+    }
+  ]
+}

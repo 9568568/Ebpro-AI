@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "template": "bit_lamp",
+  "display_name": "位状态指示灯",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      100,
+      120,
+      140,
+      60
+    ],
+    "B": [
+      260,
+      310,
+      210,
+      95
+    ]
+  },
+  "formats": [
+    {
+      "id": 50300,
+      "name": "EBClipboardObject",
+      "byte_length": 981,
+      "sha256": "d3ff49b61b936e98f5368f4fffd85c585b02fb0fb732c783e9e24907a789b3e7",
+      "sample_a_sha256": "29621d514b0dcf83cd63c75854baa95873f48f24b5a78ff8316a505290c22b2d",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 429,
+          "top": 433,
+          "right": 437,
+          "bottom": 441
+        }
+      ],
+      "anchor_groups": [
+        {
+          "x": 505,
+          "y": 509
+        },
+        {
+          "x": 533,
+          "y": 537
+        }
+      ]
+    }
+  ]
+}

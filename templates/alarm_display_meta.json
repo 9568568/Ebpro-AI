@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "alarm_display",
+  "display_name": "报警条",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "alarm_display_50273.bin"
+    }
+  ]
+}

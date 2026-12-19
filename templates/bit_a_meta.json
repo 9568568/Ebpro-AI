@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "template": "bit_a",
+  "formats": [
+    {
+      "id": 50300,
+      "name": "EBClipboardObject",
+      "file": "bit_a_50300.bin"
+    }
+  ]
+}

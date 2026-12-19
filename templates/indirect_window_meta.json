@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "indirect_window",
+  "display_name": "间接窗口",
+  "formats": [
+    {
+      "id": 50236,
+      "name": "EBClipboardObject",
+      "file": "indirect_window_50236.bin"
+    }
+  ]
+}

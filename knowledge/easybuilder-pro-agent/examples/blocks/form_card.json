@@ -1,0 +1,23 @@
+{
+  "canvas_width": 800,
+  "canvas_height": 480,
+  "blocks": [
+    {
+      "type": "form_card",
+      "x": 24,
+      "y": 80,
+      "width": 430,
+      "height": 150,
+      "title": "温区设定",
+      "rows": [
+        {
+          "label": "目标温度",
+          "address": "LW-10",
+          "integer_digits": 3,
+          "decimal_places": 1,
+          "unit": "℃"
+        }
+      ]
+    }
+  ]
+}

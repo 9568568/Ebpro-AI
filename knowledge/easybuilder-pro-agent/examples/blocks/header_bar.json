@@ -1,0 +1,15 @@
+{
+  "canvas_width": 800,
+  "canvas_height": 480,
+  "blocks": [
+    {
+      "type": "header_bar",
+      "x": 0,
+      "y": 0,
+      "width": 800,
+      "height": 60,
+      "title": "温区控制",
+      "subtitle": "运行总览"
+    }
+  ]
+}

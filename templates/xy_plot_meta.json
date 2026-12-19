@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "xy_plot",
+  "display_name": "XY 曲线图",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "xy_plot_50273.bin"
+    }
+  ]
+}

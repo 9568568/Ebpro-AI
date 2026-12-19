@@ -1,0 +1,64 @@
+{
+  "schema": 2,
+  "editor": "421s",
+  "driver": "modbus_tcp",
+  "area": "4x",
+  "kind": "numeric",
+  "bits": 32,
+  "alignment": 16,
+  "shape": {
+    "signature": "3a0000",
+    "template": "159bba4de748dabc32656d13d13eea4f6738b4fabbe81c786fd5242f439bbe7d",
+    "rect": 373,
+    "anchor": 463,
+    "protected": "b1ecd063f6ee332b1d10cd73790932dd580fdb4bf834d93c2f9d1b4ce9aee179",
+    "part": 30,
+    "selector": "0b0000"
+  },
+  "properties": {
+    "格式": {
+      "1952": "32-bit Float"
+    },
+    "一般属性": {
+      "1206": false
+    }
+  },
+  "sizes": [
+    [
+      144,
+      39
+    ]
+  ],
+  "evidence": [
+    {
+      "sample": "2b6eca00ebb87db9f833467ad1855332efd82a59c5d6327c29791eea8562d9db",
+      "blind": "453f8344f25ec485f6c440c5b2e783125b7e2a0bd89bb7cd953b530df4d24a8b",
+      "errors": 0
+    },
+    {
+      "sample": "ab500597cdc3eedadba9f853e95fad1ab507b75ce2134ff20c99d121eefc9c6c",
+      "blind": "453f8344f25ec485f6c440c5b2e783125b7e2a0bd89bb7cd953b530df4d24a8b",
+      "errors": 0
+    }
+  ],
+  "ranges": [
+    [
+      1,
+      65534
+    ]
+  ],
+  "offset_digits": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "verified_offsets": [
+    "124",
+    "1",
+    "65534",
+    "4",
+    "1000"
+  ]
+}

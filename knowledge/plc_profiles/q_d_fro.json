@@ -1,0 +1,63 @@
+{
+  "schema": 2,
+  "editor": "421s",
+  "driver": "q",
+  "area": "D",
+  "kind": "numeric",
+  "bits": 32,
+  "alignment": 16,
+  "shape": {
+    "signature": "7a0000",
+    "template": "159bba4de748dabc32656d13d13eea4f6738b4fabbe81c786fd5242f439bbe7d",
+    "rect": 373,
+    "anchor": 463,
+    "protected": "0b5e2fb30ffe9c7939bb7dfc8f2f7e03a946d34fa71457ae36082edb0fac1ffe",
+    "part": 30,
+    "selector": "a80000"
+  },
+  "properties": {
+    "格式": {
+      "1952": "32-bit Float"
+    },
+    "一般属性": {
+      "1206": false
+    }
+  },
+  "sizes": [
+    [
+      144,
+      39
+    ]
+  ],
+  "evidence": [
+    {
+      "sample": "3d14301d04a8dc2e32136a37167d8d9b44c0df24bf1879c85da720d0f50c63f3",
+      "blind": "d0d04e71678876ac723fcf2c88c74289fe8b81026553b309b8c740273a97d45a",
+      "errors": 0
+    },
+    {
+      "sample": "e7c6239181f9a48fbddd47651a6b7dfd1c3068bbc734c95324753f6552ef54b9",
+      "blind": "d0d04e71678876ac723fcf2c88c74289fe8b81026553b309b8c740273a97d45a",
+      "errors": 0
+    }
+  ],
+  "ranges": [
+    [
+      0,
+      9999
+    ]
+  ],
+  "offset_digits": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "verified_offsets": [
+    "124",
+    "0",
+    "9999",
+    "4",
+    "1000"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "combo_button",
+  "display_name": "组合按钮",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "combo_button_50273.bin"
+    }
+  ]
+}

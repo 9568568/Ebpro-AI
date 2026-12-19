@@ -1,0 +1,202 @@
+{
+  "query_ebpro_docs": [
+    "GET",
+    "/api/docs",
+    true
+  ],
+  "generate_hmi_layout": [
+    "POST",
+    "/api/generate",
+    false
+  ],
+  "select_ebpro_instance": [
+    "POST",
+    "/api/editor/select",
+    false
+  ],
+  "get_ebpro_environment": [
+    "GET",
+    "/api/status",
+    true
+  ],
+  "list_project_windows": [
+    "GET",
+    "/api/windows",
+    false
+  ],
+  "switch_project_window": [
+    "POST",
+    "/api/windows/switch",
+    false
+  ],
+  "create_project_window": [
+    "POST",
+    "/api/windows/create",
+    false
+  ],
+  "get_window_properties": [
+    "GET",
+    "/api/windows/properties",
+    true
+  ],
+  "update_window_properties": [
+    "POST",
+    "/api/windows/properties",
+    false
+  ],
+  "plan_hmi_change": [
+    "POST",
+    "/api/changes/plan",
+    false
+  ],
+  "apply_hmi_change": [
+    "POST",
+    "/api/changes/apply",
+    false
+  ],
+  "plan_batch_update": [
+    "POST",
+    "/api/changes/batch/plan",
+    false
+  ],
+  "apply_batch_update": [
+    "POST",
+    "/api/changes/batch/apply",
+    false
+  ],
+  "get_batch_update_status": [
+    "POST",
+    "/api/changes/batch/status",
+    false
+  ],
+  "read_active_canvas": [
+    "GET",
+    "/api/canvas",
+    true
+  ],
+  "save_project": [
+    "POST",
+    "/api/project/save",
+    false
+  ],
+  "capture_simulation_preview": [
+    "POST",
+    "/api/project/simulation-preview",
+    false
+  ],
+  "clear_active_canvas": [
+    "POST",
+    "/api/canvas/clear",
+    false
+  ],
+  "list_asset_library": [
+    "GET",
+    "/api/library",
+    true
+  ],
+  "place_library_item": [
+    "POST",
+    "/api/library/place",
+    false
+  ],
+  "save_clipboard_to_library": [
+    "POST",
+    "/api/library/save-clipboard",
+    false
+  ],
+  "import_plc_tags": [
+    "POST",
+    "/api/tags/import",
+    false
+  ],
+  "inspect_plc_bindings": [
+    "POST",
+    "/api/tags/inspect-plc",
+    false
+  ],
+  "preview_s7_bindings": [
+    "POST",
+    "/api/tags/preview-s7",
+    false
+  ],
+  "plan_s7_rebind": [
+    "POST",
+    "/api/tags/plan-s7-rebind",
+    false
+  ],
+  "generate_project_from_tags": [
+    "POST",
+    "/api/tags/generate-project",
+    false
+  ],
+  "configure_data_sampling": [
+    "POST",
+    "/api/data-sampling/import",
+    false
+  ],
+  "configure_event_alarms": [
+    "POST",
+    "/api/alarms/import",
+    false
+  ],
+  "read_label_library": [
+    "GET",
+    "/api/label-library",
+    false
+  ],
+  "configure_label_library": [
+    "POST",
+    "/api/label-library",
+    false
+  ],
+  "upsert_ebpro_macro": [
+    "POST",
+    "/api/macros/upsert",
+    false
+  ],
+  "detect_reference_elements": [
+    "POST",
+    "/api/assets/detect",
+    false
+  ],
+  "split_reference_image": [
+    "POST",
+    "/api/assets/split",
+    false
+  ],
+  "validate_hmi_layout": [
+    "POST",
+    "/api/layout/validate",
+    false
+  ],
+  "import_picture_assets_batch": [
+    "POST",
+    "/api/assets/import",
+    false
+  ],
+  "import_bit_lamp_asset": [
+    "POST",
+    "/api/assets/bit_lamp",
+    false
+  ],
+  "generate_hmi_widgets": [
+    "POST",
+    "/api/generate",
+    false
+  ],
+  "list_ebpro_docs": [
+    "GET",
+    "/api/docs",
+    false
+  ],
+  "search_ebpro_docs": [
+    "GET",
+    "/api/docs/search",
+    true
+  ],
+  "read_ebpro_doc": [
+    "GET",
+    "/api/docs/read",
+    true
+  ]
+}

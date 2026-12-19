@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "bit_lamp",
+  "display_name": "位状态指示灯",
+  "formats": [
+    {
+      "id": 50300,
+      "name": "EBClipboardObject",
+      "file": "bit_lamp_50300.bin"
+    }
+  ]
+}

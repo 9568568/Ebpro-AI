@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "trend_display",
+  "display_name": "趋势图",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "trend_display_50273.bin"
+    }
+  ]
+}

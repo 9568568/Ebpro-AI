@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "bar_graph",
+  "display_name": "棒图",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "bar_graph_50273.bin"
+    }
+  ]
+}

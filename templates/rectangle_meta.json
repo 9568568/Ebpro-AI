@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "rectangle",
+  "display_name": "矩形",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "rectangle_50273.bin"
+    }
+  ]
+}

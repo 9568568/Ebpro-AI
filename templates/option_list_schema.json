@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "template": "option_list",
+  "display_name": "项目选单",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      100,
+      120,
+      140,
+      60
+    ],
+    "B": [
+      260,
+      310,
+      210,
+      95
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 5263,
+      "sha256": "63af5b84e78c071923e895b0b7b190cd740228450e1fe7a31302c5de5263f5a2",
+      "sample_a_sha256": "9d1cd58237175702a4901011da5708f49d28ea144b95c4131c66f06ad4386d3a",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 497,
+          "top": 501,
+          "right": 505,
+          "bottom": 509
+        }
+      ],
+      "anchor_groups": [
+        {
+          "x": 573,
+          "y": 577
+        }
+      ]
+    }
+  ]
+}

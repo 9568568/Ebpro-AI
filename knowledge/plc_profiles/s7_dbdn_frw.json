@@ -1,0 +1,115 @@
+{
+  "schema": 2,
+  "editor": "421s",
+  "driver": "s7",
+  "area": "DBDn",
+  "kind": "numeric",
+  "bits": 32,
+  "alignment": 16,
+  "shape": {
+    "signature": "dd0100",
+    "template": "159bba4de748dabc32656d13d13eea4f6738b4fabbe81c786fd5242f439bbe7d",
+    "rect": 373,
+    "anchor": 463,
+    "protected": "b450be1341955bb8d6aaca0a73ec30da57754abf0335ee838234cecd8cb1f5d7",
+    "part": 29,
+    "selector": "690000"
+  },
+  "blocks": [
+    1,
+    2,
+    10,
+    100
+  ],
+  "properties": {
+    "格式": {
+      "1952": "32-bit Float",
+      "1200": "0",
+      "1203": "9999"
+    },
+    "一般属性": {
+      "1206": true
+    }
+  },
+  "sizes": [
+    [
+      144,
+      39
+    ]
+  ],
+  "evidence": [
+    {
+      "sample": "cd47f7aa9d4badb55cc51b768e477a7de5db4ad7ab1019769b0150900085cf96",
+      "blind": "76bafcbaef4b5afb83af28f8625ede66fbd45a88a67a3ffe639836dc5a8776d8",
+      "errors": 0
+    },
+    {
+      "sample": "a64b9b31aa8d2a3deabce6ec74a6562a0fa34d2b4384c32ba4abe3b9cfc3c390",
+      "blind": "76bafcbaef4b5afb83af28f8625ede66fbd45a88a67a3ffe639836dc5a8776d8",
+      "errors": 0
+    }
+  ],
+  "ranges": [
+    [
+      0,
+      9996
+    ]
+  ],
+  "offset_digits": [
+    5,
+    6,
+    7
+  ],
+  "verified_offsets": [
+    "100124",
+    "10000",
+    "20004",
+    "1009996",
+    "1008000",
+    "100000",
+    "20000"
+  ],
+  "styles": [
+    {
+      "size": [
+        216,
+        57
+      ],
+      "fields": {
+        "blob_properties": {
+          "data_format": "32-bit Float",
+          "input_enabled": true,
+          "integer_digits": 4,
+          "decimal_places": 1,
+          "font_size": 24,
+          "device_min": 0,
+          "device_max": 9999,
+          "font_color": "#006F76",
+          "use_vector": false,
+          "draw_interior": false,
+          "draw_frame": false,
+          "text_alignment": "center",
+          "horizontal_position": "center",
+          "vertical_position": "center",
+          "use_popup_keypad": true
+        }
+      },
+      "samples": [
+        "469314d0f6c3dc9958271f166dc7391a6039ce5f4bc212a415533e530b52520a",
+        "158c0f9d348ecb2204511dc396d0fdcc128454c7483a4c68c9b6c85fba30bdca"
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "anchors": [
+        [
+          467,
+          58,
+          10
+        ]
+      ],
+      "protected": "c027f0ce79c3faae0d2802d2e23d71b3f9b51138470c74d7d3e97a58adf81512"
+    }
+  ]
+}

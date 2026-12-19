@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "template": "trend_display",
+  "display_name": "趋势图",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      100,
+      120,
+      140,
+      60
+    ],
+    "B": [
+      260,
+      310,
+      210,
+      95
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 5157,
+      "sha256": "129afd2dde30261fc78bdcd4d0f981b5e1565e4b3c6251d5d7cf2afd09451d56",
+      "sample_a_sha256": "3593928c940fc5c0b97720933293ac4c63fc482deb3b31e9fb0e01050c9d3d7c",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 2727,
+          "top": 2731,
+          "right": 2735,
+          "bottom": 2739
+        }
+      ],
+      "anchor_groups": [
+        {
+          "x": 2803,
+          "y": 2807
+        }
+      ]
+    }
+  ]
+}

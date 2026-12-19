@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "template": "date_time",
+  "display_name": "日期/时间",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      100,
+      120,
+      241,
+      50
+    ],
+    "B": [
+      134,
+      293,
+      300,
+      76
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 403,
+      "sha256": "d59b7db6d932cb55ba16859cfd1a9b24390cbde60bd269fcbed3b44338525269",
+      "sample_a_sha256": "6d6e9161a15252cd01e8b9eede6e1e77a8a2bd62ce4683ae3b899087d89c6697",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        }
+      ],
+      "anchor_groups": []
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "template": "text",
+  "display_name": "文字/批注",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "native_position_probe",
+  "formats": [
+    {
+      "id": 50280,
+      "name": "EBClipboardObject",
+      "byte_length": 553,
+      "sha256": "1fab87ff0c47436e7662b905fa15bd16c660f6f413a52d155777cfe1d819e245",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 411,
+          "top": 415,
+          "right": 419,
+          "bottom": 423
+        }
+      ],
+      "anchor_groups": [
+        {
+          "x": 501,
+          "y": 505
+        }
+      ]
+    }
+  ]
+}

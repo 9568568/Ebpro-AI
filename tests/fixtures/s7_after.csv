@@ -1,0 +1,9 @@
+Name,Device,Address,Type,Comment,Access
+Online,BenchS7,DB2.DBX1.0,BOOL,在线,RO
+Selected,BenchS7,M3.5,BOOL,工位选中,RO
+Warning,BenchS7,M1.0,BOOL,需检查,RO
+Complete,BenchS7,DB3.DBX1.2,BOOL,工序完成,RO
+Idle,BenchS7,Q1.0,BOOL,空闲,RO
+Running,BenchS7,I4.2,BOOL,运行反馈,RO
+Present,BenchS7,I1.0,BOOL,工件到位,RO
+Ready,BenchS7,Q2.3,BOOL,准备完成,RO

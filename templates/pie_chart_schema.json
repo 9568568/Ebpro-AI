@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "template": "pie_chart",
+  "display_name": "圆饼图",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      100,
+      120,
+      140,
+      60
+    ],
+    "B": [
+      260,
+      310,
+      210,
+      95
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 439,
+      "sha256": "ca20a23621a2574782367ebc973b31af07ca40c8b7959a1be37c961bc36f7734",
+      "sample_a_sha256": "599ee3d9ba972deb8ff1e93ab5b44e5c2eee788f1ae062f50b2834988b46185e",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        }
+      ],
+      "anchor_groups": []
+    }
+  ]
+}

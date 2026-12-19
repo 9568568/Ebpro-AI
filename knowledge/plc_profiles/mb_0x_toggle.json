@@ -1,0 +1,66 @@
+{
+  "schema": 2,
+  "editor": "421s",
+  "driver": "modbus_tcp",
+  "area": "0x",
+  "kind": "bit_switch",
+  "bits": 1,
+  "alignment": 1,
+  "shape": {
+    "signature": "3a0000",
+    "template": "0cb8fdd18daa0d58b12b2c6db4d56a6d4b33c77798b75f105991d74b38b3dd86",
+    "rect": 190,
+    "anchor": null,
+    "protected": "550d06039c5b00dacac4e6f9af4a453d836251ecca17d2677bd78aa2a3365d3f",
+    "part": 25,
+    "state_anchors": [
+      266,
+      294
+    ],
+    "selector": "020800"
+  },
+  "properties": {
+    "一般属性": {
+      "1151": "切换开关"
+    }
+  },
+  "sizes": [
+    [
+      144,
+      39
+    ]
+  ],
+  "evidence": [
+    {
+      "sample": "2703964109e4523af0aad0256a70cec6feb5fdebf61a87b103a876ee98ce5b94",
+      "blind": "aa8d05b1a34fa213bdedea0f5a115bcb84799693f7ae10a599c0172429f3ccdb",
+      "errors": 0
+    },
+    {
+      "sample": "69c268f5db30f262c4ae7228920c1edb4e08651a24d9476a2d55a5fb1f0fb884",
+      "blind": "aa8d05b1a34fa213bdedea0f5a115bcb84799693f7ae10a599c0172429f3ccdb",
+      "errors": 0
+    }
+  ],
+  "ranges": [
+    [
+      1,
+      65535
+    ]
+  ],
+  "offset_digits": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "verified_offsets": [
+    "124",
+    "1",
+    "65535",
+    "4",
+    "1000",
+    "8000"
+  ]
+}

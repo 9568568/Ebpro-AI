@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "template": "meter",
+  "display_name": "表针",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_square_matched",
+  "samples": {
+    "A": [
+      100,
+      120,
+      140,
+      140
+    ],
+    "B": [
+      260,
+      310,
+      210,
+      210
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 1286,
+      "sha256": "b00e6e6facf77e1f05c4a4099598e1bc954e8c488da76c9d234a1c2ef139662d",
+      "sample_a_sha256": "93940f7d44dde5f8efe90c13aa388b1a2a5f39795cc7c77f10d8eaf7e8a8033c",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 510,
+          "top": 514,
+          "right": 518,
+          "bottom": 522
+        }
+      ],
+      "anchor_groups": [
+        {
+          "x": 586,
+          "y": 590
+        }
+      ]
+    }
+  ]
+}

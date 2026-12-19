@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "history_data_display",
+  "display_name": "历史数据显示",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "history_data_display_50273.bin"
+    }
+  ]
+}

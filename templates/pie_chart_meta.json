@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "pie_chart",
+  "display_name": "圆饼图",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "pie_chart_50273.bin"
+    }
+  ]
+}

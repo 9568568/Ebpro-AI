@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "template": "ascii",
+  "display_name": "ASCII",
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "file": "ascii_50273.bin"
+    }
+  ]
+}

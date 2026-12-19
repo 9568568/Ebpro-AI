@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "template": "xy_plot",
+  "display_name": "XY 曲线图",
+  "encoding": "<i",
+  "rect_mode": "inclusive",
+  "ready": true,
+  "verification": "two_sample_matched",
+  "samples": {
+    "A": [
+      510,
+      40,
+      300,
+      200
+    ],
+    "B": [
+      533,
+      54,
+      326,
+      203
+    ]
+  },
+  "formats": [
+    {
+      "id": 50273,
+      "name": "EBClipboardObject",
+      "byte_length": 1720,
+      "sha256": "a69feb47400dd7c3ec1a95967611eac2eaa1ce2f835828d6390feb5c4cc504ab",
+      "sample_a_sha256": "c0e752b95d045c0ffc17198f609c37390f6ad79ab74e954cf9e308daced6fd13",
+      "status": "matched",
+      "rect_groups": [
+        {
+          "left": 24,
+          "top": 28,
+          "right": 32,
+          "bottom": 36
+        },
+        {
+          "left": 596,
+          "top": 600,
+          "right": 604,
+          "bottom": 608
+        }
+      ],
+      "anchor_groups": []
+    }
+  ]
+}

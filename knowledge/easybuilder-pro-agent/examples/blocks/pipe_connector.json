@@ -1,0 +1,33 @@
+{
+  "canvas_width": 800,
+  "canvas_height": 480,
+  "blocks": [
+    {
+      "type": "pipe_connector",
+      "x": 24,
+      "y": 80,
+      "width": 455,
+      "height": 132,
+      "points": [
+        [
+          12,
+          24
+        ],
+        [
+          180,
+          24
+        ],
+        [
+          180,
+          96
+        ],
+        [
+          398,
+          96
+        ]
+      ],
+      "arrow": true,
+      "nodes": true
+    }
+  ]
+}
